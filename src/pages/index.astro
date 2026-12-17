@@ -3,11 +3,12 @@ import { Image } from "astro:assets";
 import { siteConfig } from "@/site.config";
 import { withBase } from "@/utils/url";
 import { INITIAL_M3E_PATH } from "@/scripts/m3eLoader";
-import BaseLayout from "@/layouts/BaseLayout.astro";
-import ExpressiveFlex from "@/components/expressive/ExpressiveFlex.astro";
-import ExpressiveItalic from "@/components/expressive/ExpressiveItalic.astro";
-import ExpressiveBadge from "@/components/expressive/ExpressiveBadge.astro";
-import ExpressiveHighlight from "@/components/expressive/ExpressiveHighlight.astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";import {
+  ExpressiveFlex,
+  ExpressiveItalic,
+  ExpressiveBadge,
+  ExpressiveHighlight,
+} from "@/components/expressive";
 
 const { author } = siteConfig;
 
@@ -109,24 +110,18 @@ const navPillBase =
           aria-label={author.bio}
         >
           <span class="block">
-            <ExpressiveFlex class="text-[clamp(2rem,4.5vw,2.75rem)]">
-              Crafting
-            </ExpressiveFlex>{" "}
             <ExpressiveItalic class="text-[clamp(2.35rem,5.2vw,3.25rem)]">
-              Calm
+              Patriarchal
             </ExpressiveItalic>
           </span>
           <span class="block">
-            <ExpressiveFlex class="text-[clamp(1.85rem,4vw,2.5rem)]">
-              Web
-            </ExpressiveFlex>{" "}
             <ExpressiveBadge class="text-[clamp(2.4rem,5.5vw,3.375rem)]">
-              Spaces<span class="text-primary">.</span>
+              Zen
             </ExpressiveBadge>
           </span>
         </h2>
 
-        {
+<!--        {
           author.roles.length > 0 && (
             <p class="home-reveal mt-6 flex flex-wrap items-center justify-center gap-2 font-mono text-xs text-muted-foreground [animation-delay:175ms] md:justify-start">
               {author.roles.map((role, index) => (
@@ -142,27 +137,32 @@ const navPillBase =
               ))}
             </p>
           )
-        }
+        }-->
 
-        <p
+<!--        <p
           class="home-manifesto home-reveal mt-3 text-[clamp(1.0625rem,1.8vw,1.21875rem)] leading-[1.72] text-muted-foreground [animation-delay:235ms]"
         >
-          A minimal space for thoughtful essays, tactile motion, and{" "}
-          <ExpressiveHighlight>expressive</ExpressiveHighlight> typography on
-          the open web.
-        </p>
+
+        </p>-->
 
         <nav
           aria-label="Quick links"
           class="home-reveal mt-7 flex flex-wrap items-center justify-center gap-1.5 font-mono text-[13px] [animation-delay:295ms] md:justify-start"
         >
           <a
+            href={withBase("/abhidharma")}
+            class={`${navPillBase} bg-primary-container px-3.5 font-semibold text-on-primary-container hover:bg-primary hover:text-primary-foreground`}
+          >
+            Luận
+          </a>
+          <a
             href={withBase("/blog")}
             class={`${navPillBase} bg-primary-container px-3.5 font-semibold text-on-primary-container hover:bg-primary hover:text-primary-foreground`}
           >
-            Blog
+            Bài viết
           </a>
-          <a href={withBase("/about")} class={navPillBase}>About</a>
+          <a href={withBase("/enlighteners")} class={`${navPillBase} bg-accent-container px-3.5 font-semibold text-on-accent-container hover:bg-accent hover:text-accent-foreground`}>Giác giả</a>
+          <a href={withBase("/koans")} class={`${navPillBase} bg-accent-container px-3.5 font-semibold text-on-accent-container hover:bg-accent hover:text-accent-foreground`}>Công án</a>
           <a href={withBase("/explore")} class={navPillBase}>Explore</a>
           {
             siteConfig.commandPalette.enabled && (

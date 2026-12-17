@@ -35,7 +35,8 @@ export interface ExploreLink {
   readonly href: string;
 }
 
-export interface FriendLink {
+export interface ChannelLink {
+  readonly id: string;
   readonly title: string;
   readonly intro: string;
   readonly link: string;
@@ -52,7 +53,7 @@ export interface TopLevelRouteConfig {
 export interface NavigationConfig {
   readonly fab: readonly FabLink[];
   readonly explore: readonly ExploreLink[];
-  readonly friends: readonly FriendLink[];
+  readonly channels: readonly ChannelLink[];
   readonly routes: readonly TopLevelRouteConfig[];
 }
 

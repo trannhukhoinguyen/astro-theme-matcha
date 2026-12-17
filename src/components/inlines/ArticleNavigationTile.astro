@@ -14,9 +14,9 @@ const post = (await getCollection("blog")).find((p) => p.id === postId)!;
 
 <article>
   <NavigationTile
-    title={post.data.title}
-    subtitle={clip_markdown(post.body)}
-    href={`/blog/${post.id}`}
+    title={post?.data.title}
+    subtitle={clip_markdown(post?.body)}
+    href={`/blog/${post?.id}`}
     leadingIcon="mdi:book-open-page-variant"
   />
 </article>

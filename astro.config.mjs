@@ -7,11 +7,12 @@ import { rehypeHeadingIds, unified } from "@astrojs/markdown-remark";
 import rehypeAutolinkHeadings from "rehype-autolink-headings";
 import tailwindcss from "@tailwindcss/vite";
 import icon from "astro-icon";
+import AutoImport from "astro-auto-import";
 
 function resolveSiteAndBase() {
   if (process.env.SITE_URL || process.env.BASE_PATH) {
     return {
-      site: process.env.SITE_URL || "https://example.com",
+      site: process.env.SITE_URL || "https://tosuthien.org",
       base: process.env.BASE_PATH || "/",
     };
   }
@@ -28,7 +29,7 @@ function resolveSiteAndBase() {
   }
 
   return {
-    site: "https://example.com",
+    site: "https://tosuthien.org",
     base: "/",
   };
 }
@@ -40,6 +41,21 @@ export default defineConfig({
   site,
   base,
   integrations: [
+    AutoImport({
+      imports: [
+        // Hoặc bạn cũng có thể dùng alias (nếu project đã setup alias @/)
+        "@/components/expressive/ExpressiveFlex.astro",
+        "@/components/expressive/ExpressiveItalic.astro",
+        "@/components/expressive/ExpressiveBadge.astro",
+        "@/components/expressive/ExpressiveHighlight.astro",
+        "@/components/inlines/NavigationTile.astro",
+        "@/components/inlines/ArticleNavigationTile.astro",
+        "@/components/ui/SutraFieldset.astro",
+        "@/components/ui/DharmaFieldset.astro",
+        "@/components/ui/DialogueBubble.astro",
+        "@/components/ui/Link2Post.astro",
+      ],
+    }),
     mdx(),
     sitemap(),
     icon({
@@ -75,7 +91,7 @@ export default defineConfig({
   fonts: [
     {
       provider: fontProviders.fontsource(),
-      name: "Fira Sans",
+      name: "Be Vietnam Pro",
       cssVariable: "--font-lato",
       fallbacks: ["sans-serif"],
     },
@@ -87,29 +103,29 @@ export default defineConfig({
     },
     {
       provider: fontProviders.fontsource(),
-      name: "Fira Code",
+      name: "JetBrains Mono",
       cssVariable: "--font-fira-code",
       fallbacks: ["monospace"],
     },
     {
       provider: fontProviders.fontsource(),
-      name: "Dancing Script",
+      name: "Pacifico",
       cssVariable: "--font-dancing-script",
       fallbacks: ["cursive"],
     },
     {
       provider: fontProviders.fontsource(),
-      name: "Roboto Flex",
+      name: "Plus Jakarta Sans",
       cssVariable: "--font-flex",
-      weights: ["300 900"],
+      weights: ["200 800"],
       styles: ["normal"],
       fallbacks: ["sans-serif"],
     },
     {
       provider: fontProviders.fontsource(),
-      name: "Fraunces",
+      name: "Playfair Display",
       cssVariable: "--font-serif-flex",
-      weights: ["300 900"],
+      weights: ["400 900"],
       styles: ["normal", "italic"],
       fallbacks: ["serif"],
     },

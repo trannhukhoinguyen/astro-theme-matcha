@@ -126,10 +126,10 @@
   --color-card-foreground: var(--card-foreground);
 
   --font-sans:
-    var(--font-lato), "PingFang SC", "Hiragino Sans GB", "Noto Sans SC",
+    var(--font-lato), "Source Sans 3", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC",
     "Microsoft YaHei", system-ui, sans-serif;
   --font-serif:
-    var(--font-lora), "Noto Serif SC", "Songti SC", Georgia, serif;
+    var(--font-lora), "Source Serif 4 / Merriweather", "Source Serif 4", "Noto Serif SC", "Songti SC", Georgia, serif;
   --font-mono:
     var(--font-fira-code), ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-handwriting: var(--font-dancing-script), cursive;

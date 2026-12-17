@@ -1,19 +1,23 @@
 import authorAvatar from "@/assets/avatar.svg";
-import friendAvatarOne from "@/assets/friend-1.svg";
-import friendAvatarTwo from "@/assets/friend-2.svg";
+import channel1 from "@/assets/social-avatar/channel1.jpg";
+import channel2 from "@/assets/social-avatar/channel2.jpg";
+import channel3 from "@/assets/social-avatar/channel3.jpg";
+import channel4 from "@/assets/social-avatar/channel4.jpg";
+import channel5 from "@/assets/social-avatar/channel5.jpg";
+import channel6 from "@/assets/social-avatar/channel6.jpg";
+import channel7 from "@/assets/social-avatar/channel7.jpg";
 import { defineSiteConfig, type SiteConfig } from "@/types/config";
 
 export const siteConfig: SiteConfig = defineSiteConfig({
   site: {
-    title: "Matcha",
-    description:
-      "A minimal Astro blog theme with Material 3 Expressive motion and OKLCH theming.",
+    title: "Tổ Sư Thiền",
+    description: "",
     lang: "zh-CN",
     dateLocale: "zh-CN",
   },
 
   author: {
-    name: "Hakurei",
+    name: "Tổ Sư Thiền",
     bio: "Crafting Calm Web Spaces.",
     avatar: authorAvatar,
     roles: ["Writer", "Designer", "Web Developer", "Open-Source Enthusiast"],
@@ -47,68 +51,112 @@ export const siteConfig: SiteConfig = defineSiteConfig({
         icon: "mdi:home",
       },
       {
-        href: "/blog",
-        label: "Blog",
-        icon: "mdi:book-open-page-variant",
-      },
-      {
-        href: "/friends",
-        label: "Friends",
+        href: "/channels",
+        label: "Kênh",
         icon: "mdi:account-group",
       },
       {
         href: "/explore",
-        label: "Explore",
+        label: "Khám phá",
         icon: "mdi:compass-outline",
       },
     ],
     explore: [
       {
         title: "Home",
-        description: "Minimal single-screen landing page.",
+        description: "Trang chủ",
         href: "/",
       },
       {
-        title: "Blog",
-        description: "Browse all articles and essays.",
+        title: "BÀI VIẾT",
+        description: "Xem articles and essays.",
         href: "/blog",
       },
       {
-        title: "About Me",
-        description: "A short introduction and links.",
-        href: "/about",
+        title: "GIÁC GIẢ",
+        description: "Xem enlighteners.",
+        href: "/enlighteners",
       },
       {
-        title: "Friends",
+        title: "CÔNG ÁN",
+        description: "Xem enlighteners.",
+        href: "/koans",
+      },
+      {
+        title: "LUẬN",
+        description: "Xem LUẬN",
+        href: "/abhidharma",
+      },
+      {
+        title: "KÊNH",
         description: "Blogs and people worth reading.",
-        href: "/friends",
+        href: "/channels",
       },
       {
         title: "Tags",
-        description: "Explore posts by topic.",
+        description: "Xem posts by topic.",
         href: "/tag",
       },
     ],
-    friends: [
+    channels: [
       {
-        title: "Example Blog",
-        intro: "Notes on typography, web standards, and calm interfaces.",
-        link: "https://example.com",
-        avatar: friendAvatarOne,
+        id: "channel1",
+        title: "THAM TỔ SƯ THIỀN",
+        intro: "",
+        link: "https://www.youtube.com/@thamtosuthien000",
+        avatar: channel1,
       },
       {
-        title: "Design Journal",
-        intro: "Essays on color systems, layouts, and everyday tools.",
-        link: "https://example.com",
-        avatar: friendAvatarTwo,
+        id: "channel2",
+        title: "Tổ Sư Thiền",
+        intro: "",
+        link: "https://www.youtube.com/@t%E1%BB%95s%C6%B0thi%E1%BB%81n",
+        avatar: channel2,
+      },
+      {
+        id: "channel3",
+        title: "Tổ Sư Thiền",
+        intro: "",
+        link: "https://www.youtube.com/@thientosu9432",
+        avatar: channel3,
+      },
+      {
+        id: "channel4",
+        title: "Tông Phong Tổ Sư Thiền",
+        intro: "",
+        link: "https://www.youtube.com/@T%C3%B4ngPhongT%E1%BB%95S%C6%B0Thi%E1%BB%81n",
+        avatar: channel4,
+      },
+      {
+        id: "channel5",
+        title: "Tổ Sư Thiền Hà Nội",
+        intro: "",
+        link: "https://www.youtube.com/@tosuthienhanoi",
+        avatar: channel5,
+      },
+      {
+        id: "channel6",
+        title: "Tổ Sư Thiền _ Tham Thoại Đầu",
+        intro: "",
+        link: "https://www.youtube.com/@ToSuThien_ThamTho%E1%BA%A1i%C4%90%E1%BA%A7u",
+        avatar: channel6,
+      },
+      {
+        id: "channel7",
+        title: "Tổ Sư Thiền",
+        intro: "",
+        link: "https://www.youtube.com/@tosuthien_org",
+        avatar: channel7,
       },
     ],
     routes: [
       { path: "/", label: "HOME" },
-      { path: "/blog", label: "BLOG" },
-      { path: "/explore", label: "EXPLORE" },
-      { path: "/friends", label: "FRIENDS" },
-      { path: "/about", label: "ABOUT" },
+      { path: "/abhidharma", label: "LUẬN" },
+      { path: "/blog", label: "BÀI VIẾT" },
+      { path: "/enlighteners", label: "GIÁC GIẢ" },
+      { path: "/koans", label: "CÔNG ÁN" },
+      { path: "/explore", label: "KHÁM PHÁ" },
+      { path: "/channels", label: "KÊNH" },
       { path: "/tag", label: "TAGS" },
     ],
   },
