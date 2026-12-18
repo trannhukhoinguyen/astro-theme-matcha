@@ -8,8 +8,6 @@ import FeaturedCard from "@/components/wiki-type/FeaturedCard.astro";
 import { getKoanUrl } from "@/utils/koan.ts";
 import { getTimeAgo } from "@/utils/dateUtils";
 
-export const prerender = false;
-
 const allKoans = await getCollection("koans");
 
 // Hàm chuẩn hóa category: loại bỏ khoảng trắng thừa ở đầu/cuối

@@ -8,8 +8,6 @@ import FeaturedCard from "@/components/wiki-type/FeaturedCard.astro";
 import { getEnlightenerUrl } from "@/utils/enlighteners.ts";
 import { getTimeAgo } from "@/utils/dateUtils";
 
-export const prerender = false;
-
 const allEnlighteners = await getCollection("enlighteners");
 
 // Hàm chuẩn hóa category: loại bỏ khoảng trắng thừa ở đầu/cuối
