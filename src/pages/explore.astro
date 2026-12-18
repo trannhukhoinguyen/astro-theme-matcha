@@ -4,10 +4,17 @@ import { siteConfig } from "@/site.config";
 
 import Divider from "@/components/Divider.astro";
 import FlatGrid from "@/components/FlatGrid.astro";
-import DecorativeCard from "@/components/DecorativeCard.astro";
-import DecorativeIndex from "@/components/DecorativeIndex.astro";
-import DecorativeTitle from "@/components/DecorativeTitle.astro";
-import ExpressiveItalic from "@/components/expressive/ExpressiveItalic.astro";
+import {
+  DecorativeCard,
+  DecorativeIndex,
+  DecorativeTitle,
+} from "@/components/decorative";
+import {
+  ExpressiveFlex,
+  ExpressiveItalic,
+  ExpressiveBadge,
+  ExpressiveHighlight,
+} from "@/components/expressive";
 import { Icon } from "astro-icon/components";
 
 const { navigation, author } = siteConfig;

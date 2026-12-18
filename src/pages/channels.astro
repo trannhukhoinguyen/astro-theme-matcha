@@ -2,8 +2,12 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { siteConfig } from "@/site.config";
 import { Image } from "astro:assets";
-import ExpressiveItalic from "@/components/expressive/ExpressiveItalic.astro";
-import ExpressiveBadge from "@/components/expressive/ExpressiveBadge.astro";
+import {
+  ExpressiveFlex,
+  ExpressiveItalic,
+  ExpressiveBadge,
+  ExpressiveHighlight,
+} from "@/components/expressive";
 
 const channels = siteConfig.navigation.channels;
 ---

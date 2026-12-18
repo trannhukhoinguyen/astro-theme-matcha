@@ -5,8 +5,6 @@ import type { CollectionEntry } from "astro:content";
 import Layout from "@/layouts/wiki-type/EnlightenerLayout.astro";
 import { getEnlightenerSlug, getEnlightenerUrl } from "@/utils/enlighteners.ts";
 import ALL_ENLIGHTENERS from "@/data/enlighteners/AllEnlightenersDb.tsx";
-import CopyCode from '@/components/ui/minrock-style/CopyCode.astro';
-import RelatedPostList from "@/components/postList/RelatedPostList.astro";
 
 export async function getStaticPaths() {
   const enlighteners = await getCollection("enlighteners");
@@ -136,6 +134,4 @@ if (tabLabels.length === 0) {
   showThisAudio={showThisAudio}
 >
   <Content />
-
-  <CopyCode />
 </Layout>

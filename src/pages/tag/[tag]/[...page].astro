@@ -2,10 +2,17 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import type { GetStaticPaths, Page } from "astro";
 import { siteConfig } from "@/site.config";
-import ArticlesNavigator from "@/components/ArticlesNavigator.astro";
-import ArticleTile from "@/components/ArticleTile.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import ExpressiveBadge from "@/components/expressive/ExpressiveBadge.astro";
+import {
+  ArticlesNavigator,
+  ArticleTile,
+} from "@/components/article";
+import {
+  ExpressiveFlex,
+  ExpressiveItalic,
+  ExpressiveBadge,
+  ExpressiveHighlight,
+} from "@/components/expressive";
 import { snake_case } from "@/utils/snakecase";
 import { withBase } from "@/utils/url";
 

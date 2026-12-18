@@ -5,10 +5,16 @@ import { Icon } from "astro-icon/components";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { siteConfig } from "@/site.config";
 import { withBase } from "@/utils/url";
-import ArticlesNavigator from "@/components/ArticlesNavigator.astro";
-import ArticleTile from "@/components/ArticleTile.astro";
-import ExpressiveItalic from "@/components/expressive/ExpressiveItalic.astro";
-import ExpressiveBadge from "@/components/expressive/ExpressiveBadge.astro";
+import {
+  ArticlesNavigator,
+  ArticleTile,
+} from "@/components/article";
+import {
+  ExpressiveFlex,
+  ExpressiveItalic,
+  ExpressiveBadge,
+  ExpressiveHighlight,
+} from "@/components/expressive";
 
 interface Props {
   page: Page<CollectionEntry<"blog">>;

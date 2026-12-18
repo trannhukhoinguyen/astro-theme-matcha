@@ -1,4 +1,4 @@
-import type { EnlightenerInfo } from "@/types.js";
+import type { EnlightenerInfo } from "@/types.ts";
 
 const InMasterDb: EnlightenerInfo[] = [
   {
